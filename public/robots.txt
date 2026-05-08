@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://sieuthidamynghe.vn/sitemap.xml

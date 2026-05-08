@@ -1,0 +1,6 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+RewriteCond %{HTTP_HOST} ^www.manyluxmusic.com
+RewriteRule ^.*$ https://manyluxmusic.com%{REQUEST_URI} [R=301,L]
